@@ -1,0 +1,7 @@
+numpy>=2.0
+langchain-core>=1.9
+langchain-ollama>=1.2
+pyarrow>=18
+matplotlib>=3.9
+pytest>=8
+kaggle>=1.7

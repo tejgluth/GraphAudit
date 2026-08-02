@@ -1,0 +1,21 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/corpora/
+data/corpora-v1/
+data/indexes/
+data/official/
+research/sources/
+*.log
+.DS_Store
+dist/
+results/E005-official/
+results/E007-official-complete/
+paper/build/
+
+# scratch and private submission records
+tmp/
+output/submission-confirmation.jpg
+output/submission-status.json

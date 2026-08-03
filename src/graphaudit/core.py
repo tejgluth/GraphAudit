@@ -62,7 +62,7 @@ def module_name(path: str, source_paths: set[str] | None = None) -> str:
     p = path.removesuffix(".py").replace("/", ".")
     if p.endswith(".__init__"):
         p = p[:-9]
-    return p.removeprefix("src")
+    return p.removeprefix("src.")
 
 
 def import_graph(files: dict[str, str]) -> tuple[list[tuple[int, int]], dict]:

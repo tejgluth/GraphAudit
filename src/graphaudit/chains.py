@@ -65,7 +65,7 @@ class GraphRetriever(BaseRetriever):
 
     def _get_relevant_documents(self, query: str, *, run_manager) -> list[Document]:
         ranking = self.index.ranked(query, self.edges)[self.arm]
-        return [Document(page_content=self.index.files[p], metadata={"source": p, "rank": i, "arm": self.arm}) for i, p in enumerate(ranking)]
+        return [Document(page_content=self.index.files[p], metadata={"source": p, "rank": i, "arm": self.arm}) for i, p in enumerate(ranking, 1)]
 
     def all_arms(self) -> Runnable[str, dict[str, list[str]]]:
         return RunnableLambda(lambda query: self.index.ranked(query, self.edges))

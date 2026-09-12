@@ -33,7 +33,7 @@ def gold_files(patch):
 def metrics(ranking, gold):
     g = set(gold)
     ranks = [i + 1 for i, path in enumerate(ranking) if path in g]
-    return {"hit1": float(bool(set(ranking[:1]) & g)), "hit5": float(bool(set(ranking[:10]) & g)), "hit10": float(bool(ranks)), "recall10": len(set(ranking[:10]) & g) / max(1, len(g)), "all10": float(bool(g) and g <= set(ranking[:10])), "mrr10": 1 / min(ranks) if ranks else 0.}
+    return {"hit1": float(bool(set(ranking[:1]) & g)), "hit5": float(bool(set(ranking[:5]) & g)), "hit10": float(bool(ranks)), "recall10": len(set(ranking[:10]) & g) / max(1, len(g)), "all10": float(bool(g) and g <= set(ranking[:10])), "mrr10": 1 / min(ranks) if ranks else 0.}
 
 
 def interval(records, field, comparator=None, repeats=4000):

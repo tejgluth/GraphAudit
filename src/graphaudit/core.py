@@ -38,7 +38,7 @@ class BM25:
     def score(self, query: str) -> list[float]:
         scores = [0.] * self.n
         # Binary query terms avoid repeated stack-trace tokens dominating.
-        for term in tokens(query):
+        for term in sorted(set(tokens(query))):
             postings = self.postings.get(term, ())
             idf = math.log(1 + (self.n - len(postings) + .5) / (len(postings) + .5))
             for i, tf in postings:

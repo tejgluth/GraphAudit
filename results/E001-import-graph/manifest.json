@@ -1,0 +1,35 @@
+{
+  "run": "E001-import-graph",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "tasks": 78,
+  "split": "all",
+  "code_hashes": {
+    "src/graphaudit/__init__.py": "6af0c15b46e91d74ea77ac99a7efb46c2d4fb96142c455bc1de381eae70740ad",
+    "src/graphaudit/core.py": "c0322565865da2de31251e5c9a9885093f46aa881ec6faf29c9d20e63bedabea",
+    "scripts/run_retrieval.py": "dca7cb1b92bef04ac5f4575303d598ddc45e6c090213b968d48e1a3397c1a98a"
+  },
+  "task_file_sha256": "d6ffd84014533b4d8fefa909aba03fc4c18f5b40a6f52145c49f9858b55b127f",
+  "created_utc": "2026-10-23T03:43:12Z",
+  "configuration": {
+    "k": 10,
+    "lexical_seed_files": 5,
+    "restart": 0.5,
+    "diffusion_steps": 12,
+    "null_seeds": [
+      11,
+      29,
+      47
+    ],
+    "rrf_constant": 60,
+    "prefixes": [
+      0,
+      1,
+      3,
+      5,
+      10
+    ],
+    "graph": "undirected resolved Python imports",
+    "query": "original problem_statement only"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "requests": 162,
+  "inference_calls": 162,
+  "unique_prompts": 160,
+  "arms": {
+    "chunk_bm25": {
+      "tasks": 54,
+      "pooled_hit1": 0.6851851851851852,
+      "macro_hit1": 0.6875,
+      "oracle_hit10": 0.8888888888888888,
+      "invalid": 0,
+      "median_prompt_tokens": 4908.0,
+      "paired_macro_delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "per_repo": {
+        "astropy/astropy": 0.75,
+        "django/django": 1.0,
+        "matplotlib/matplotlib": 0.6666666666666666,
+        "mwaskom/seaborn": 1.0,
+        "pallets/flask": 1.0,
+        "psf/requests": 0.25,
+        "pydata/xarray": 0.0,
+        "pylint-dev/pylint": 0.75,
+        "pytest-dev/pytest": 0.6666666666666666,
+        "scikit-learn/scikit-learn": 0.8333333333333334,
+        "sphinx-doc/sphinx": 0.5,
+        "sympy/sympy": 0.8333333333333334
+      }
+    },
+    "null_11_rrf": {
+      "tasks": 54,
+      "pooled_hit1": 0.6111111111111112,
+      "macro_hit1": 0.6319444444444445,
+      "oracle_hit10": 0.8518518518518519,
+      "invalid": 0,
+      "median_prompt_tokens": 4906.0,
+      "paired_macro_delta_ci95": [
+        -0.17361111111111108,
+        0.04861111111111111
+      ],
+      "wins": 1,
+      "losses": 5,
+      "per_repo": {
+        "astropy/astropy": 0.75,
+        "django/django": 0.8333333333333334,
+        "matplotlib/matplotlib": 0.6666666666666666,
+        "mwaskom/seaborn": 1.0,
+        "pallets/flask": 1.0,
+        "psf/requests": 0.5,
+        "pydata/xarray": 0.0,
+        "pylint-dev/pylint": 0.5,
+        "pytest-dev/pytest": 0.5,
+        "scikit-learn/scikit-learn": 0.8333333333333334,
+        "sphinx-doc/sphinx": 0.5,
+        "sympy/sympy": 0.5
+      }
+    },
+    "rrf": {
+      "tasks": 54,
+      "pooled_hit1": 0.6111111111111112,
+      "macro_hit1": 0.625,
+      "oracle_hit10": 0.9074074074074074,
+      "invalid": 0,
+      "median_prompt_tokens": 4902.5,
+      "paired_macro_delta_ci95": [
+        -0.17361111111111113,
+        0.03472222222222222
+      ],
+      "wins": 2,
+      "losses": 6,
+      "per_repo": {
+        "astropy/astropy": 0.75,
+        "django/django": 1.0,
+        "matplotlib/matplotlib": 0.5,
+        "mwaskom/seaborn": 1.0,
+        "pallets/flask": 1.0,
+        "psf/requests": 0.25,
+        "pydata/xarray": 0.0,
+        "pylint-dev/pylint": 0.5,
+        "pytest-dev/pytest": 0.5,
+        "scikit-learn/scikit-learn": 1.0,
+        "sphinx-doc/sphinx": 0.5,
+        "sympy/sympy": 0.5
+      }
+    }
+  },
+  "search_rank1_control": {
+    "macro_hit1": 0.4444444444444445,
+    "pooled_hit1": 0.42592592592592593,
+    "model_minus_search_ci95": [
+      0.02777777777777778,
+      0.46527777777777773
+    ],
+    "model_wins": 17,
+    "model_losses": 3
+  }
+}

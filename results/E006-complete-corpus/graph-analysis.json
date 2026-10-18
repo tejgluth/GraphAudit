@@ -1,0 +1,70 @@
+{
+  "dev": {
+    "tasks": 24,
+    "macro_real_minus_null": 0.0,
+    "ci95": [
+      -0.13888888888888887,
+      0.11111111111111112
+    ],
+    "per_repo": {
+      "astropy/astropy": 0.0,
+      "django/django": 0.0,
+      "matplotlib/matplotlib": 0.0,
+      "mwaskom/seaborn": 0.0,
+      "pallets/flask": 0.0,
+      "psf/requests": 0.16666666666666669,
+      "pydata/xarray": 0.33333333333333337,
+      "pylint-dev/pylint": 0.0,
+      "pytest-dev/pytest": 0.0,
+      "scikit-learn/scikit-learn": 0.0,
+      "sphinx-doc/sphinx": -0.5,
+      "sympy/sympy": 0.0
+    }
+  },
+  "evaluation": {
+    "tasks": 54,
+    "macro_real_minus_null": 0.02314814814814815,
+    "ci95": [
+      -0.027777777777777776,
+      0.0925925925925926
+    ],
+    "per_repo": {
+      "astropy/astropy": 0.0,
+      "django/django": 0.0,
+      "matplotlib/matplotlib": 0.0,
+      "mwaskom/seaborn": 0.0,
+      "pallets/flask": 0.0,
+      "psf/requests": 0.0,
+      "pydata/xarray": -0.1111111111111111,
+      "pylint-dev/pylint": 0.0,
+      "pytest-dev/pytest": 0.0,
+      "scikit-learn/scikit-learn": 0.16666666666666666,
+      "sphinx-doc/sphinx": 0.22222222222222224,
+      "sympy/sympy": 0.0
+    }
+  },
+  "confirmation": {
+    "tasks": 222,
+    "macro_real_minus_null": 0.003252767396874592,
+    "ci95": [
+      -0.058025026838432636,
+      0.06168193419013765
+    ],
+    "per_repo": {
+      "django/django": 0.022012578616352207,
+      "matplotlib/matplotlib": 0.02222222222222223,
+      "pytest-dev/pytest": -0.037037037037037035,
+      "scikit-learn/scikit-learn": 0.06666666666666667,
+      "sphinx-doc/sphinx": -0.08333333333333333,
+      "sympy/sympy": 0.028985507246376812
+    }
+  },
+  "diagnostics": {
+    "parse_failures": 15,
+    "median_edge_overlap": 0.18561184789942708,
+    "min_edge_overlap": 0.08582621082621082,
+    "max_edge_overlap": 0.6521739130434783,
+    "source_tasks": 300,
+    "unrandomized_null_graphs": 0
+  }
+}
